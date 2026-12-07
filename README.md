@@ -10,8 +10,8 @@ Each workflow covers **the problem, the steps, the prompt, a worked example and 
 
 | # | Workflow | What it does | Time saved |
 |---|---|---|---|
-| 1 | [Campaign bookings → account tracker](campaign-tracker/) | Turns booking confirmations into tracker rows (revenue, dates, products, lead targets) and flags missing or inconsistent details | _[add your figure]_ |
-| 2 | [Billing reconciliation](billing-reconciliation/) | Matches what the client is billed against what was actually delivered, and lists every mismatch to resolve | **30 minutes → 5 minutes** per check |
+| 1 | Campaign bookings → account tracker | Turns booking confirmations into tracker rows (revenue, dates, products, lead targets) and flags missing or inconsistent details | **15 minutes → 2 minutes** per one task. Can contain multiple bookings |
+| 2 | Billing reconciliation | Matches what the client is billed against what was actually delivered, and lists every mismatch to resolve | **30 minutes → 5 minutes** per check |
 
 ## How I work with AI
 
